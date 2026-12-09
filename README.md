@@ -4,7 +4,7 @@
 
 **Wenhao Xu<sup>1</sup>, Haoyuan Shi<sup>1</sup>, Tiancheng Li<sup>1</sup>, Jiacheng Fu<sup>1</sup>,**
 <br>
-**Yue Li<sup>1</sup>, Yueyi Zhang<sup>2</sup>, Zhiwei Xiong<sup>1*</sup>**
+**Yue Li<sup>1</sup>, Yueyi Zhang<sup>2</sup>, Zhiwei Xiong<sup>1&#42;</sup>**
 
 <sup>1</sup>University of Science and Technology of China, Hefei, China
 <br>
@@ -17,6 +17,6 @@
 <br>
 <br>
 
-**🚧 Coming soon!**
-
 </div>
+
+## 🚧 Coming soon!
